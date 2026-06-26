@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - LocalMarket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1><a href="../loja/">LocalMarket</a></h1>
+            <nav>
+                <a href="../loja/">Voltar à Loja</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cart-container">
+        <h2>Seu Carrinho de Compras</h2>
+        
+        <div id="cart-empty" class="empty-message">
+            <p>Seu carrinho está vazio</p>
+            <a href="../loja/" class="btn-continue">Continuar Comprando</a>
+        </div>
+
+        <div id="cart-content" class="cart-content" style="display: none;">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Preço Unitário</th>
+                        <th>Quantidade</th>
+                        <th>Subtotal</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">R$ 0,00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Frete:</span>
+                    <span id="shipping">R$ 0,00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="total">R$ 0,00</span>
+                </div>
+            </div>
+
+            <div class="cart-actions">
+                <a href="../loja/" class="btn btn-secondary">Continuar Comprando</a>
+                <a href="../pagamento/" class="btn btn-primary">Ir para Pagamento</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 LocalMarket - Carros Clássicos. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
